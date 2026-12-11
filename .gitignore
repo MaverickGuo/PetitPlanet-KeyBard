@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Working outputs & intermediate data
+out/
+out_midi/
+out_band/
+out_poly/
+music/
+midi/
+macros/
+report/
+_tune/
+
+# Large media & copyrighted source audio/MIDI
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.mid
+*.midi
+*.npz
+*.zip
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

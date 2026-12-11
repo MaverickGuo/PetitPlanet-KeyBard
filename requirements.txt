@@ -1,0 +1,5 @@
+-r requirements-midi.txt
+torch
+torchaudio
+demucs
+torchcrepe

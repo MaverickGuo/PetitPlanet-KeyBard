@@ -1,0 +1,4377 @@
+{
+  "name": "无中生有_1分11秒",
+  "type": 1,
+  "delay": 50,
+  "info": {
+    "keyList": [
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 300,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 880,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 1320,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 1100,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "d",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "d",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 660,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 410,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 660,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "d",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "d",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "d",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "d",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 880,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 110,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "a",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 410,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 660,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 660,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 410,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 410,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 660,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 80,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 660,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 80,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 190,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "l",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 80,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 80,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 30,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 880,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "s",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 330,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 440,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "k",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 220,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "j",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "down",
+        "hover": false
+      },
+      {
+        "val": 660,
+        "type": "time",
+        "press": null,
+        "hover": false
+      },
+      {
+        "val": "f",
+        "type": "key",
+        "press": "up",
+        "hover": false
+      },
+      {
+        "val": 1500,
+        "type": "time",
+        "press": null,
+        "hover": false
+      }
+    ]
+  }
+}
