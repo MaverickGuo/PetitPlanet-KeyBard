@@ -1,4 +1,4 @@
-# 成品示例（《星布谷地》笛子七键）
+# 成品示例（《星布谷地》Petit Planet 笛子七键）
 
 默认键位映射：`A S D F J K L` 对应 `C4 D4 E4 F4 G4 A4 B4`（`do re mi fa so la ti`），长按吹奏模式（`sustain`）。
 
