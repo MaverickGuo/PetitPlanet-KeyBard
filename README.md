@@ -120,9 +120,9 @@ python map_to_keys.py "out_midi/<曲名>/notes.json" --hold tap
 
 ## 开箱即用成品示例
 
-见 [examples/](examples/README.md)，内置 2 份面向《星布谷地》笛子调优好的 M HUB 鼠标宏 JSON 与对应简谱：
-- `无中生有_1分11秒.json`
-- `DAMIDAMI_上半场.json`（870/1008 事件，精准卡拍无缝循环）
+见 [examples/](examples/README.md)，内置 2 首面向《星布谷地》（Petit Planet）笛子调优好的成品，均包含 **M HUB 鼠标宏 JSON** 与 **简谱+按键双行谱子**（既可一键导入宏自动演奏，也可对照谱子直接手弹）：
+- **无中生有**：[`无中生有.json`](examples/无中生有.json) ｜ [`无中生有_谱子.md`](examples/无中生有_谱子.md)
+- **DAMIDAMI**：[`DAMIDAMI.json`](examples/DAMIDAMI.json) ｜ [`DAMIDAMI_谱子.md`](examples/DAMIDAMI_谱子.md)
 
 ---
 
